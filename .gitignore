@@ -1,3 +1,9 @@
+# AWS CDK
+cdk-python/.venv/
+cdk-python/__pycache__/
+cdk-python/*.pyc
+cdk-python/cdk.out/
+
 # Logs
 logs
 *.log
