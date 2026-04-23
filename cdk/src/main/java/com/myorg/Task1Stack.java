@@ -67,7 +67,4 @@ public class Task1Stack extends Stack {
                 .value(distribution.getDistributionDomainName())
                 .build());
     }
-
-
-
 }
