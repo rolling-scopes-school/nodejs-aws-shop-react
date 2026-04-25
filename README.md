@@ -36,3 +36,9 @@ Runs tests in console, in browser or with coverage.
 ### `lint`, `prettier`
 
 Runs linting and formatting for all files in `src` folder.
+
+## URLs
+
+[CloudFront](https://d25w41okoa8qcj.cloudfront.net/)
+
+[S3 Bucket](http://mv-antipin-rs-school-app.s3-website.eu-north-1.amazonaws.com/)

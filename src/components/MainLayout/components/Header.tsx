@@ -33,7 +33,7 @@ export default function Header() {
             underline="none"
             to="/"
           >
-            My Store!
+            Max Antipin's Store!
           </Link>
         </Typography>
 
