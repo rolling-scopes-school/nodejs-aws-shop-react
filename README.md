@@ -21,6 +21,12 @@ This is frontend starter project for nodejs-aws mentoring program. It uses the f
 
 Starts the project in dev mode with mocked API on local environment.
 
+## Task 3 Product Service setup
+
+1. Create `.env` in the project root (you can copy from `.env.example`).
+2. Set `VITE_PRODUCT_SERVICE_API_URL` to your deployed Product Service HTTP API URL.
+3. Run `npm start` and verify the PLP loads data from `GET /products`.
+
 ### `build`
 
 Builds the project for production in `dist` folder.
