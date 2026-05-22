@@ -28,7 +28,13 @@ export default function CSVFileImport({ url, title }: CSVFileImportProps) {
       return;
     }
 
+    const authorizationToken = localStorage.getItem("authorization_token");
     const response = await axios.get<string>(url, {
+      headers: authorizationToken
+        ? {
+            Authorization: `Basic ${authorizationToken}`,
+          }
+        : undefined,
       params: {
         name: file.name,
       },
