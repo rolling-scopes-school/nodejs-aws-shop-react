@@ -61,6 +61,7 @@
     "workerDirectory": "public"
   },
   "overrides": {
+    "headers-polyfill": "3.0.4",
     "@mui/styles": {
       "react": "$react",
       "@types/react": "$@types/react"
